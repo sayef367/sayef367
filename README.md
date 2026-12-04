@@ -1,104 +1,41 @@
 <div align="center">
-  <!-- Top Animated Typing Banner -->
+
+  <!-- Hero: frosted glass banner -->
   <a href="https://github.com/sayef367">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&height=100&lines=Hi+%F0%9F%90%8B%2C+I'm+Md+Sayeful+Islam;Software+Engineer+from+Bangladesh;%3C+React+%7C+Next.js+%7C+React+Native+%2F%3E;%3C+Node.js+%7C+NestJS+%7C+TypeScript+%2F%3E" alt="Typing Header" />
+    <img src="./assets/hero.svg" width="100%" alt="Hi, I'm Md Sayeful Islam — Software Engineer from Bangladesh. React, Next.js, React Native, Node.js, NestJS, TypeScript." />
   </a>
 
+  <!-- Social links -->
   <p>
-    <a href="https://github.com/sayef367">
-      <img src="https://komarev.com/ghpvc/?username=sayef367&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-    </a>
+    <a href="mailto:mirsayeful367@gmail.com"><img src="https://img.shields.io/badge/Gmail-17133A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" /></a>
+    <a href="https://linkedin.com/in/mir-md-sayeful-islam-a927401b3" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-17133A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzRGOUNGOSIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+    <a href="https://facebook.com/mdsayefulislam" target="_blank"><img src="https://img.shields.io/badge/Facebook-17133A?style=for-the-badge&logo=facebook&logoColor=4B8DF8" alt="Facebook" /></a>
+    <a href="https://twitter.com/sayef367" target="_blank"><img src="https://img.shields.io/badge/X-17133A?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
+    <a href="https://instagram.com/sayef367" target="_blank"><img src="https://img.shields.io/badge/Instagram-17133A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+    <br />
+    <img src="https://komarev.com/ghpvc/?username=sayef367&label=Profile%20Views&color=7C6CF2&style=flat-square" alt="Profile views" />
   </p>
 
-  <!-- Social Media Badges -->
-  <p>
-    <a href="mailto:mirsayeful367@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-    <a href="https://linkedin.com/in/mir-md-sayeful-islam-a927401b3" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://facebook.com/mdsayefulislam" target="_blank">
-      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-    </a>
-    <a href="https://twitter.com/sayef367" target="_blank">
-      <img src="https://img.shields.io/badge/TWITTER-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
-    </a>
-    <a href="https://instagram.com/sayef367" target="_blank">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-    </a>
-  </p>
+  <!-- About + skill levels -->
+  <img src="./assets/about-skills.svg" width="100%" alt="About me: currently working on front-end, React Native and backend development. Ask me about JavaScript, TypeScript, React, Next.js, React Native, NestJS, Express, Node, Bun and monorepos. Reach me at mirsayeful367@gmail.com. Always open to collaborating on open-source projects. Skill levels: Front End 5/5, Mobile (React Native) 4/5, Back End 3/5, AI Engineer 2/5." />
+
+<br /><br />
+
+  <!-- Tech stack -->
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech stack. Languages: TypeScript, JavaScript, Python, C++. Frontend and mobile: React, Next.js, React Native, Tailwind CSS, Ant Design. Backend and data: Node.js, Bun, NestJS, FastAPI, MongoDB, MySQL. Tools and hosting: Vercel, Postman." />
+
+<br /><br />
+
+  <!-- GitHub statistics, themed to match the glass cards -->
+  <img src="https://github-stats-extended.vercel.app/api?username=sayef367&show_icons=true&count_private=true&hide_border=false&border_radius=18&bg_color=135,1A1442,0C1B33&border_color=3A3470&title_color=61DAFB&text_color=CBD5E1&icon_color=A78BFA&ring_color=61DAFB" alt="Sayef's GitHub stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sayef367&layout=compact&hide_border=false&border_radius=18&bg_color=135,1A1442,0C1B33&border_color=3A3470&title_color=61DAFB&text_color=CBD5E1" alt="Top languages" height="165" />
+
+  <br />
+
+  <img src="https://streak-stats.demolab.com/?user=sayef367&border_radius=18&background=135,1A1442,0C1B33&border=3A3470&stroke=3A3470&ring=61DAFB&fire=F472B6&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=61DAFB&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub streak" width="700" />
+
+<br /><br />
+
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for visiting! Let's build something awesome together." />
+
 </div>
-
----
-
-### 💻 About Me
-
-* 🔭 Currently working on **Front-End, React Native, and Backend Development**
-* 💬 Ask me about **JavaScript, TypeScript, React, Next.js, React Native, NestJS, Express, Node, Bun, & Monorepos**
-* 📧 How to reach me: **mirsayeful367@gmail.com**
-* 🤝 I’m always open to collaborating on open-source projects!
-
----
-
-### 🛠️ Tech Stack & Skills
-
-<p align="left">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <br/>
-  
-  <!-- Frontend & Mobile -->
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" alt="Ant Design" />
-  <br/>
-
-  <!-- Backend & Databases -->
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" alt="Bun" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <br/>
-
-  <!-- Tools & Hosting -->
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-</p>
-
-### 📈 Engineering Skills Level
-
-| Skill | Rating |
-| :--- | :---: |
-| **Front End** | ★★★★★ |
-| **Mobile (React Native)** | ★★★★☆ |
-| **Back End** | ★★★☆☆ |
-| **AI Engineer** | ★★☆☆☆ |
-
----
-
-### 📊 GitHub Statistics
-
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=sayef367&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Sayef's GitHub Stats" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sayef367&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sayef367&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="97%" />
-</div>
-
----
-
-<p align="center">
-  <i>Thanks for visiting! Let's build something awesome together.</i>
-</p>
