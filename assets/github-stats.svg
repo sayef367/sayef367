@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="578" viewBox="0 0 840 578" role="img" aria-label="Md Sayeful Islam's GitHub stats: 0 stars, 13 commits in the last year, 0 pull requests, 0 issues, contributed to 0 repositories, rank C. Top languages: JavaScript 84.2%, HTML 9.8%, CSS 3.6%, TypeScript 1.4%, PHP 0.9%. 3,744 total contributions, current streak 1 days, longest streak 47 days.">
+<title>Md Sayeful Islam's GitHub stats: 0 stars, 13 commits in the last year, 0 pull requests, 0 issues, contributed to 0 repositories, rank C. Top languages: JavaScript 84.2%, HTML 9.8%, CSS 3.6%, TypeScript 1.4%, PHP 0.9%. 3,744 total contributions, current streak 1 days, longest streak 47 days.</title>
+<style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .shine { animation: shine 9s ease-in-out infinite; }
+    @keyframes shine { 0% { transform: translateX(0); } 45%, 100% { transform: translateX(1300px); } }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3.2); opacity: 0; } }
+    .grow { transform-box: fill-box; transform-origin: 0 50%; animation: grow .7s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .rise { animation: rise .8s cubic-bezier(.2,.8,.2,1) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .ring { animation: ring 1.4s cubic-bezier(.2,.8,.2,1) .3s both; }
+    @keyframes ring { from { stroke-dasharray: 0 100; } }
+    @media (prefers-reduced-motion: reduce) {
+        .shine, .pulse, .grow, .rise, .ring { animation: none; }
+    }
+</style>
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#0B0821"/>
+        <stop offset="0.55" stop-color="#120E33"/>
+        <stop offset="1" stop-color="#071A2E"/>
+    </linearGradient>
+    <linearGradient id="glassFill" x1="0" y1="0" x2="0.35" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.17"/>
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="glassStroke" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.6"/>
+        <stop offset="0.3" stop-color="#FFFFFF" stop-opacity="0.14"/>
+        <stop offset="0.7" stop-color="#FFFFFF" stop-opacity="0.06"/>
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="shineGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.09"/>
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#61DAFB"/>
+        <stop offset="0.5" stop-color="#A78BFA"/>
+        <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#61DAFB"/>
+        <stop offset="0.55" stop-color="#A78BFA"/>
+        <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <filter id="orbBlur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="frost" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur stdDeviation="26"/>
+        <feColorMatrix type="saturate" values="1.35"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+        <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3.5"/></filter>
+    
+    <linearGradient id="seg" gradientUnits="userSpaceOnUse" x1="552" y1="0" x2="788" y2="0">
+        <stop offset="0" stop-color="#61DAFB"/>
+        <stop offset="0.6" stop-color="#A78BFA"/>
+        <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <mask id="fireCut" maskUnits="userSpaceOnUse" x="0" y="0" width="840" height="578">
+        <rect width="840" height="578" fill="#FFFFFF"/>
+        <circle cx="420" cy="414" r="15" fill="#000000"/>
+    </mask>
+    <clipPath id="outer"><rect width="840" height="578" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#outer)">
+    <rect width="840" height="578" fill="url(#bg)"/>
+    <rect width="840" height="578" fill="url(#dots)"/>
+    <g id="orbs" filter="url(#orbBlur)"><circle cx="70" cy="90" r="150" fill="#61DAFB" fill-opacity="0.42"/><circle cx="470" cy="20" r="130" fill="#A78BFA" fill-opacity="0.45"/><circle cx="820" cy="150" r="150" fill="#3B82F6" fill-opacity="0.5"/><circle cx="230" cy="548" r="150" fill="#A78BFA" fill-opacity="0.5"/><circle cx="700" cy="568" r="160" fill="#F472B6" fill-opacity="0.42"/></g>
+    
+    <clipPath id="statsGlass"><rect x="24" y="24" width="480" height="280" rx="22"/></clipPath>
+    <rect x="30" y="40" width="468" height="280" rx="22" fill="#000000" opacity="0.45" filter="url(#softShadow)"/>
+    <g clip-path="url(#statsGlass)">
+        <rect width="840" height="100%" fill="url(#bg)"/>
+        <use xlink:href="#orbs" filter="url(#frost)"/>
+        <rect x="24" y="24" width="480" height="280" fill="url(#glassFill)"/>
+        <rect x="24" y="24" width="480" height="280" filter="url(#grain)" opacity="0.07"/>
+        <ellipse cx="168" cy="24" rx="216" ry="60" fill="#FFFFFF" opacity="0.07" filter="url(#glow)"/>
+        <g class="shine"><rect x="-260" y="-16" width="170" height="610" fill="url(#shineGrad)" transform="skewX(-20)"/></g>
+    </g>
+    <rect x="24.6" y="24.6" width="478.8" height="278.8" rx="22" fill="none" stroke="url(#glassStroke)" stroke-width="1.2"/>
+    
+    <clipPath id="langGlass"><rect x="524" y="24" width="292" height="280" rx="22"/></clipPath>
+    <rect x="530" y="40" width="280" height="280" rx="22" fill="#000000" opacity="0.45" filter="url(#softShadow)"/>
+    <g clip-path="url(#langGlass)">
+        <rect width="840" height="100%" fill="url(#bg)"/>
+        <use xlink:href="#orbs" filter="url(#frost)"/>
+        <rect x="524" y="24" width="292" height="280" fill="url(#glassFill)"/>
+        <rect x="524" y="24" width="292" height="280" filter="url(#grain)" opacity="0.07"/>
+        <ellipse cx="611.6" cy="24" rx="131.4" ry="60" fill="#FFFFFF" opacity="0.07" filter="url(#glow)"/>
+        
+    </g>
+    <rect x="524.6" y="24.6" width="290.8" height="278.8" rx="22" fill="none" stroke="url(#glassStroke)" stroke-width="1.2"/>
+    
+    <clipPath id="streakGlass"><rect x="24" y="324" width="792" height="230" rx="22"/></clipPath>
+    <rect x="30" y="340" width="780" height="230" rx="22" fill="#000000" opacity="0.45" filter="url(#softShadow)"/>
+    <g clip-path="url(#streakGlass)">
+        <rect width="840" height="100%" fill="url(#bg)"/>
+        <use xlink:href="#orbs" filter="url(#frost)"/>
+        <rect x="24" y="324" width="792" height="230" fill="url(#glassFill)"/>
+        <rect x="24" y="324" width="792" height="230" filter="url(#grain)" opacity="0.07"/>
+        <ellipse cx="261.6" cy="324" rx="356.4" ry="60" fill="#FFFFFF" opacity="0.07" filter="url(#glow)"/>
+        <g class="shine"><rect x="-260" y="-16" width="170" height="610" fill="url(#shineGrad)" transform="skewX(-20)"/></g>
+    </g>
+    <rect x="24.6" y="324.6" width="790.8" height="228.8" rx="22" fill="none" stroke="url(#glassStroke)" stroke-width="1.2"/>
+    
+    <rect x="52" y="50" width="34" height="34" rx="10.2" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="69" y="73.84" font-size="19" text-anchor="middle">📊</text>
+    <text x="100" y="73" font-size="20" font-weight="700" fill="#F8FAFC">GitHub Stats</text>
+    <text class="mono" x="476" y="72" font-size="11.5" fill="#94A3B8" text-anchor="end">~/stats</text>
+    <line x1="52" y1="96" x2="476" y2="96" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <g class="rise" style="animation-delay:0.10s">
+        <rect x="52" y="115" width="26" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+        <text x="65" y="133" font-size="13.5" text-anchor="middle">⭐</text>
+        <text x="90" y="133" font-size="14.5" fill="#CBD5E1">Total Stars Earned</text>
+        <text class="mono" x="324" y="133.5" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="end">0</text>
+    </g>
+    <g class="rise" style="animation-delay:0.18s">
+        <rect x="52" y="151" width="26" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+        <text x="65" y="169" font-size="13.5" text-anchor="middle">📝</text>
+        <text x="90" y="169" font-size="14.5" fill="#CBD5E1">Commits (last year)</text>
+        <text class="mono" x="324" y="169.5" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="end">13</text>
+    </g>
+    <g class="rise" style="animation-delay:0.26s">
+        <rect x="52" y="187" width="26" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+        <text x="65" y="205" font-size="13.5" text-anchor="middle">🔀</text>
+        <text x="90" y="205" font-size="14.5" fill="#CBD5E1">Pull Requests</text>
+        <text class="mono" x="324" y="205.5" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="end">0</text>
+    </g>
+    <g class="rise" style="animation-delay:0.34s">
+        <rect x="52" y="223" width="26" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+        <text x="65" y="241" font-size="13.5" text-anchor="middle">🐞</text>
+        <text x="90" y="241" font-size="14.5" fill="#CBD5E1">Issues Opened</text>
+        <text class="mono" x="324" y="241.5" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="end">0</text>
+    </g>
+    <g class="rise" style="animation-delay:0.42s">
+        <rect x="52" y="259" width="26" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+        <text x="65" y="277" font-size="13.5" text-anchor="middle">📦</text>
+        <text x="90" y="277" font-size="14.5" fill="#CBD5E1">Contributed To (last year)</text>
+        <text class="mono" x="324" y="277.5" font-size="15" font-weight="700" fill="#F8FAFC" text-anchor="end">0</text>
+    </g>
+    <line x1="350" y1="116" x2="350" y2="280" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <circle cx="408" cy="190" r="48" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="9"/>
+    
+    <circle class="ring" cx="408" cy="190" r="48" fill="none" stroke="url(#ringGrad)" stroke-width="9" stroke-linecap="round" pathLength="100" stroke-dasharray="3.4 100" transform="rotate(-90 408 190)" opacity="0.6" filter="url(#glow)"/>
+    <circle class="ring" cx="408" cy="190" r="48" fill="none" stroke="url(#ringGrad)" stroke-width="9" stroke-linecap="round" pathLength="100" stroke-dasharray="3.4 100" transform="rotate(-90 408 190)"/>
+    <text x="408" y="201" font-size="30" font-weight="800" fill="#F8FAFC" text-anchor="middle">C</text>
+    <text class="mono" x="408" y="266" font-size="11" letter-spacing="1.5" fill="#94A3B8" text-anchor="middle">RANK</text>
+    
+    <rect x="552" y="50" width="34" height="34" rx="10.2" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="569" y="73.84" font-size="19" text-anchor="middle">🧬</text>
+    <text x="600" y="73" font-size="20" font-weight="700" fill="#F8FAFC">Top Languages</text>
+    
+    <line x1="552" y1="96" x2="788" y2="96" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <circle cx="557" cy="116" r="6.5" fill="#f1e05a" opacity="0.55" filter="url(#glow)"/>
+    <circle cx="557" cy="116" r="4.5" fill="#f1e05a"/>
+    <text x="570" y="120.5" font-size="14" font-weight="600" fill="#F8FAFC">JavaScript</text>
+    <text class="mono" x="788" y="120.5" font-size="12" fill="#94A3B8" text-anchor="end">84.22%</text>
+    <rect x="552" y="130.5" width="236" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect class="grow" style="animation-delay:0.25s" x="552" y="130.5" width="198.8" height="8" rx="4" fill="url(#seg)" opacity="0.65" filter="url(#glow)"/>
+    <rect class="grow" style="animation-delay:0.25s" x="552" y="130.5" width="198.8" height="8" rx="4" fill="url(#seg)"/>
+    <circle cx="557" cy="154" r="6.5" fill="#e34c26" opacity="0.55" filter="url(#glow)"/>
+    <circle cx="557" cy="154" r="4.5" fill="#e34c26"/>
+    <text x="570" y="158.5" font-size="14" font-weight="600" fill="#F8FAFC">HTML</text>
+    <text class="mono" x="788" y="158.5" font-size="12" fill="#94A3B8" text-anchor="end">9.81%</text>
+    <rect x="552" y="168.5" width="236" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect class="grow" style="animation-delay:0.37s" x="552" y="168.5" width="23.2" height="8" rx="4" fill="url(#seg)" opacity="0.65" filter="url(#glow)"/>
+    <rect class="grow" style="animation-delay:0.37s" x="552" y="168.5" width="23.2" height="8" rx="4" fill="url(#seg)"/>
+    <circle cx="557" cy="192" r="6.5" fill="#663399" opacity="0.55" filter="url(#glow)"/>
+    <circle cx="557" cy="192" r="4.5" fill="#663399"/>
+    <text x="570" y="196.5" font-size="14" font-weight="600" fill="#F8FAFC">CSS</text>
+    <text class="mono" x="788" y="196.5" font-size="12" fill="#94A3B8" text-anchor="end">3.59%</text>
+    <rect x="552" y="206.5" width="236" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect class="grow" style="animation-delay:0.49s" x="552" y="206.5" width="8.5" height="8" rx="4" fill="url(#seg)" opacity="0.65" filter="url(#glow)"/>
+    <rect class="grow" style="animation-delay:0.49s" x="552" y="206.5" width="8.5" height="8" rx="4" fill="url(#seg)"/>
+    <circle cx="557" cy="230" r="6.5" fill="#3178c6" opacity="0.55" filter="url(#glow)"/>
+    <circle cx="557" cy="230" r="4.5" fill="#3178c6"/>
+    <text x="570" y="234.5" font-size="14" font-weight="600" fill="#F8FAFC">TypeScript</text>
+    <text class="mono" x="788" y="234.5" font-size="12" fill="#94A3B8" text-anchor="end">1.45%</text>
+    <rect x="552" y="244.5" width="236" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect class="grow" style="animation-delay:0.61s" x="552" y="244.5" width="8" height="8" rx="4" fill="url(#seg)" opacity="0.65" filter="url(#glow)"/>
+    <rect class="grow" style="animation-delay:0.61s" x="552" y="244.5" width="8" height="8" rx="4" fill="url(#seg)"/>
+    <circle cx="557" cy="268" r="6.5" fill="#4F5D95" opacity="0.55" filter="url(#glow)"/>
+    <circle cx="557" cy="268" r="4.5" fill="#4F5D95"/>
+    <text x="570" y="272.5" font-size="14" font-weight="600" fill="#F8FAFC">PHP</text>
+    <text class="mono" x="788" y="272.5" font-size="12" fill="#94A3B8" text-anchor="end">0.93%</text>
+    <rect x="552" y="282.5" width="236" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <rect class="grow" style="animation-delay:0.73s" x="552" y="282.5" width="8" height="8" rx="4" fill="url(#seg)" opacity="0.65" filter="url(#glow)"/>
+    <rect class="grow" style="animation-delay:0.73s" x="552" y="282.5" width="8" height="8" rx="4" fill="url(#seg)"/>
+    
+    <rect x="52" y="350" width="34" height="34" rx="10.2" fill="#FFFFFF" fill-opacity="0.09" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <text x="69" y="373.84000000000003" font-size="19" text-anchor="middle">🔥</text>
+    <text x="100" y="373" font-size="20" font-weight="700" fill="#F8FAFC">Contribution Streak</text>
+    <text class="mono" x="788" y="372" font-size="11.5" fill="#94A3B8" text-anchor="end">~/streak</text>
+    <line x1="52" y1="396" x2="788" y2="396" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <line x1="288" y1="416" x2="288" y2="532" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <line x1="552" y1="416" x2="552" y2="532" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <g class="rise" style="animation-delay:0.15s">
+        <text x="156" y="459" font-size="34" font-weight="800" fill="#F8FAFC" text-anchor="middle">3,744</text>
+        <text x="156" y="512" font-size="14.5" fill="#CBD5E1" text-anchor="middle">Total Contributions</text>
+        <text class="mono" x="156" y="532" font-size="11.5" fill="#94A3B8" text-anchor="middle">Jan 25, 2021 – Present</text>
+    </g>
+    <g mask="url(#fireCut)">
+        <circle cx="420" cy="448" r="34" fill="#FFFFFF" fill-opacity="0.04" stroke="url(#ringGrad)" stroke-width="6" opacity="0.6" filter="url(#glow)"/>
+        <circle cx="420" cy="448" r="34" fill="none" stroke="url(#ringGrad)" stroke-width="6"/>
+    </g>
+    <text x="420" y="421" font-size="20" text-anchor="middle">🔥</text>
+    <text class="rise" style="animation-delay:.1s" x="420" y="459" font-size="30" font-weight="800" fill="#F8FAFC" text-anchor="middle">1</text>
+    <text x="420" y="512" font-size="14.5" font-weight="700" fill="#61DAFB" text-anchor="middle">Current Streak</text>
+    <text class="mono" x="420" y="532" font-size="11.5" fill="#94A3B8" text-anchor="middle">Dec 7</text>
+    <g class="rise" style="animation-delay:0.2s">
+        <text x="684" y="459" font-size="34" font-weight="800" fill="#F8FAFC" text-anchor="middle">47</text>
+        <text x="684" y="512" font-size="14.5" fill="#CBD5E1" text-anchor="middle">Longest Streak</text>
+        <text class="mono" x="684" y="532" font-size="11.5" fill="#94A3B8" text-anchor="middle">Sep 1, 2025 – Oct 17, 2025</text>
+    </g>
+</g>
+<rect x="0.5" y="0.5" width="839" height="577" rx="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.08"/>
+</svg>
